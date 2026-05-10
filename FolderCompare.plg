@@ -1,0 +1,76 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: FolderCompare - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x409 /fo"Release/FolderCompare.res" /d "NDEBUG" /d "_AFXDLL" "D:\ProjectNew\Native\FolderCompare_v2\FolderCompare.rc"" 
+Creating temporary file "C:\Users\Elev\AppData\Local\Temp\RSP6E98.tmp" with contents
+[
+/nologo /MD /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /Fp"Release/FolderCompare.pch" /Yu"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\ProjectNew\Native\FolderCompare_v2\FolderCompare.cpp"
+"D:\ProjectNew\Native\FolderCompare_v2\FolderCompareDlg.cpp"
+]
+Creating command line "cl.exe @C:\Users\Elev\AppData\Local\Temp\RSP6E98.tmp" 
+Creating temporary file "C:\Users\Elev\AppData\Local\Temp\RSP6E99.tmp" with contents
+[
+/nologo /MD /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /Fp"Release/FolderCompare.pch" /Yc"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\ProjectNew\Native\FolderCompare_v2\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\Elev\AppData\Local\Temp\RSP6E99.tmp" 
+Creating command line "link.exe /nologo /subsystem:windows /incremental:no /pdb:"Release/FolderCompare.pdb" /machine:I386 /out:"Release/FolderCompare.exe"  .\Release\FolderCompare.obj .\Release\FolderCompareDlg.obj .\Release\StdAfx.obj .\Release\FolderCompare.res "
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+StdAfx.cpp
+Compiling...
+FolderCompare.cpp
+FolderCompareDlg.cpp
+Generating Code...
+Linking...
+
+
+
+<h3>Results</h3>
+FolderCompare.exe - 0 error(s), 0 warning(s)
+<h3>
+--------------------Configuration: FolderCompare - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x409 /fo"Debug/FolderCompare.res" /d "_DEBUG" /d "_AFXDLL" "D:\ProjectNew\Native\FolderCompare_v2\FolderCompare.rc"" 
+Creating temporary file "C:\Users\Elev\AppData\Local\Temp\RSP706E.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /FR"Debug/" /Fp"Debug/FolderCompare.pch" /Yu"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"D:\ProjectNew\Native\FolderCompare_v2\FolderCompare.cpp"
+"D:\ProjectNew\Native\FolderCompare_v2\FolderCompareDlg.cpp"
+]
+Creating command line "cl.exe @C:\Users\Elev\AppData\Local\Temp\RSP706E.tmp" 
+Creating temporary file "C:\Users\Elev\AppData\Local\Temp\RSP706F.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_AFXDLL" /D "_MBCS" /FR"Debug/" /Fp"Debug/FolderCompare.pch" /Yc"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"D:\ProjectNew\Native\FolderCompare_v2\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\Elev\AppData\Local\Temp\RSP706F.tmp" 
+Creating command line "link.exe /nologo /subsystem:windows /incremental:yes /pdb:"Debug/FolderCompare.pdb" /debug /machine:I386 /out:"Debug/FolderCompare.exe" /pdbtype:sept  .\Debug\FolderCompare.obj .\Debug\FolderCompareDlg.obj .\Debug\StdAfx.obj .\Debug\FolderCompare.res "
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+StdAfx.cpp
+Compiling...
+FolderCompare.cpp
+FolderCompareDlg.cpp
+Generating Code...
+Linking...
+Creating command line "bscmake.exe /nologo /o"Debug/FolderCompare.bsc"  .\Debug\StdAfx.sbr .\Debug\FolderCompare.sbr .\Debug\FolderCompareDlg.sbr"
+Creating browse info file...
+<h3>Output Window</h3>
+
+
+
+<h3>Results</h3>
+FolderCompare.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
